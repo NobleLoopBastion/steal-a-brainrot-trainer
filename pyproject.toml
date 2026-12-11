@@ -1,0 +1,17 @@
+[project]
+name = "steal-a-brainrot-trainer"
+version = "0.3.0"
+description = "Sample preset printer for Steal a Brainrot"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+steal-a-brainrot-trainer = "steal_a_brainrot_trainer.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# xsyn-c8db
