@@ -1,0 +1,4 @@
+# runtime pins for steal-a-brainrot-trainer (rt4p-4f52e6)
+tomli; python_version < '3.11'
+rich
+# czha-3875
