@@ -1,0 +1,6 @@
+# rt4p-4f52e6
+dist/
+composer.lock
+tmp/
+*.tsbuildinfo
+# mcmj-23b3
